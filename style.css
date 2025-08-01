@@ -1,0 +1,45 @@
+:root{
+    --thisIsColorContainer:green;
+    --thisIsForRedColor:red;
+}
+body{
+    background-color: blue;
+}
+
+h1{
+    background-color:var(--thisIsColorContainer);
+}
+button{
+    color:var(--thisIsColorContainer);
+    background-color:var(--thisIsForRedColor);
+    border-color:2px solid var(--thisIsColorContainer);
+    cursor:pointer;
+
+}
+button:hover{
+    background-color: yellow;
+    opacity:2;
+    border-radius: 2px;
+    
+}
+p{
+    background-color: var(--thisIsColorContainer);
+    color:var(--thisIsForRedColor);
+}
+
+div{
+    --localVarColor:gray;
+    background-color: var(--thisIsForRedColor);
+}
+@media only screen and (max-wdth:400px){
+    body{
+ background-color: yellow;  
+   } 
+}
+@media only screen and (max-wdth:400px){
+    div{
+        height:100px;
+        width:100px;
+        background-color: blueviolet;
+    }
+}
